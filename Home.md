@@ -6,4 +6,4 @@ This can be especially challenging for the Mac Pro 1,1 units.  This wiki and t r
 
 This wiki is focused primarily on the MacPro 1,1 as it proves to be the most difficult to system to update / upgrade.  Later generations, however, may follow this same general path.
 
-To get started, take a look at [Updating the Firmware](updating-the-firmware).  Then see what it takes to [Install another OS](install-anorther-os)
+To get started, take a look at [Updating the Firmware](updating-the-firmware).  Then see what it takes to [Install another OS](install-another-os)
